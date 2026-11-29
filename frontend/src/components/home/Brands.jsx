@@ -3,11 +3,12 @@ import "../../styles/components/home/brands.scss";
 
 const Brands = () => {
   const brands = [
-    { name: "Panasonic", logo: "/images/brands/panasonic.svg" },
-    { name: "Daikin", logo: "/images/brands/daikin.svg" },
-    { name: "Fronius", logo: "/images/brands/fronius.svg" },
-    { name: "FoxESS", logo: "/images/brands/foxess.svg" },
-    { name: "Mitsubishi", logo: "/images/brands/mitsubishi.svg" },
+    { name: "Vaillant", logo: "/images/brands/panasonic.svg" },
+    { name: "Bosch", logo: "/images/brands/daikin.svg" },
+    { name: "Saunier Duval", logo: "/images/brands/fronius.svg" },
+    { name: "LG", logo: "/images/brands/foxess.svg" },
+    { name: "AUX", logo: "/images/brands/mitsubishi.svg" },
+    { name: "QIK", logo: "/images/brands/mitsubishi.svg" },
   ];
 
   return (

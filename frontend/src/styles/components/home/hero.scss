@@ -255,3 +255,22 @@
 		transform: scale(1.3);
 	}
 }
+
+/* =========================================
+6. DOPASOWANIE SLAJDU POMPY CIEPŁA (DESKTOP)
+   ========================================= */
+.hero_slider_slide--pompa {
+	@media (min-width: 993px) {
+		.hero_slider_bg {
+			img {
+				display: block;
+				width: 72%; // wyciąga pompę Vaillant spod sidebara (32vw) i zmniejsza zoom
+				object-position: center 75%; // zjeżdża kadrem na pompę Vaillant i dolnego Boscha
+
+				// Płynnie wtapia prawą krawędź zdjęcia w granatowe tło pod sidebarem
+				-webkit-mask-image: linear-gradient(to right, #000 84%, transparent 100%);
+				mask-image: linear-gradient(to right, #000 84%, transparent 100%);
+			}
+		}
+	}
+}

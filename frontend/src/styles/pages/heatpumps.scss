@@ -794,4 +794,15 @@
 			}
 		}
 	}
+
+	// ==========================================
+	// 9. DOPASOWANIE ZDJĘCIA POMPY W HERO
+	// ==========================================
+	@media (min-width: 992px) {
+
+		.page_hero_image:first-child,
+		.page_hero_slide:first-child img {
+			object-position: center 75%;
+		}
+	}
 }
